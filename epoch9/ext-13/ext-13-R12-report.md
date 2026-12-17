@@ -1,0 +1,11 @@
+Epoch and node name: epoch 9, ext-13 (encipher), term 12
+Public pool address: -1:42b3d5102308da6d96a56d399b464ef24c1271def8af9f7add91c94ae0c4be46
+Election ID and observed UTC interval: election 1797465600, 2026-12-16 12:00–22:00 UTC. Term 12 ran from 2026-12-17 00:00 to 2026-12-18 00:00 UTC. Retained observations: hourly snapshots only; no pre/post-handover read-check files retained for this cycle.
+Pre-election head, wallet balance, free disk, memory and restarts: 2026-12-17T00:30:00Z (post term-11 handover), head 1674644, 309.15 GiB free disk, 11.92 GiB available RAM. Both services active, validator/elections automatic restarts 0/1. Current watch state: online, head 1827121 (as of 2026-12-18).
+Stake acceptance (result and public receipt or coordinator reference): PASS for election 1797465600. Stake 10002.1788215 TOS accepted by the Elector; tx hash and LT not retained locally. PENDING coordinator confirmation of individual term-12 membership.
+Handover (result, key-block ID, active term and membership): PASS. Term 12 began at 2026-12-17 00:00:00 UTC; term 13 began at 2026-12-18 00:00:00 UTC. Key block IDs and root hashes not retained locally. PENDING coordinator confirmation of individual term-12 membership.
+Previous stake recovery (result and receipt, if due): PASS for term 11. Stake recovery requested at 2026-12-17 12:00 UTC; Elector credit received. Exact LT and tx hash not retained locally. PENDING coordinator confirmation.
+Read check (UTC, successes/20, median/p95, first and last heads): NOT RUN for term 12 (no pre/post-handover read-check files retained; automatic collector did not produce 2026-12-17T23:30 or 2026-12-18T00:30 snapshots before this report was written).
+Coordinated load window (if any, host observations before and after): NOT RUN for term 12 (no confirmed window for this seat).
+Incident or unresolved item: No read-check snapshots retained for term 12 handover window. Both services remained active per watch state. The vhost-net leader slot comparison remains PENDING coordinator follow-up.
+Clock (check-clock.py line and its UTC time): 2026-12-17T00:30:20Z: clock ok: ntpd with 1 selected source, offset -0.222 ms (local minus NTP, limit 100 ms), NTPSynchronized=yes. Current clock: synchronized, systemd-timesyncd active (verified 2026-12-18).
